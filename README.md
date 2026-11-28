@@ -1,0 +1,1 @@
+Publique todos os arquivos desta pasta na raiz do GitHub Pages. Os cinco vídeos estão em assets e carregam ao abrir o player. Configure WhatsApp e vídeo de apresentação em config.js. O vídeo de 27/11 foi confirmado pelo solicitante como relato de contemplação. Confirme autorização de publicação dos vídeos.
